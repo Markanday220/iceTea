@@ -1,0 +1,13 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" rx="40" fill="url(#gradient)"/>
+  <path d="M100 50L120 80H80L100 50Z" fill="white" opacity="0.9"/>
+  <path d="M100 60L115 85H85L100 60Z" fill="#10b981"/>
+  <circle cx="100" cy="120" r="40" fill="white" opacity="0.2"/>
+  <text x="100" y="135" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="white" text-anchor="middle">JT</text>
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10b981"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+</svg>
