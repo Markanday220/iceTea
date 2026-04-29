@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-tea-cream: #FDFCF7;
+  --color-tea-green: #4A6741;
+  --color-tea-dark: #1A1A1A;
+  --color-tea-accent: #C5A059;
+
+  --font-sans: 'Outfit', sans-serif;
+}
+
+:root {
+  --tea-cream: #FDFCF7;
+  --tea-green: #4A6741;
+  --tea-dark: #1A1A1A;
+  --tea-accent: #C5A059;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--tea-cream);
+  color: var(--tea-dark);
+  overflow-x: hidden;
+}
+
+canvas {
+  max-width: 100vw;
+  max-height: 100vh;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.section-padding {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-padding {
+    padding-left: 6rem;
+    padding-right: 6rem;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--tea-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--tea-green);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a5234;
+}
+
+@keyframes scroll-indicator {
+  0% {
+    transform: translateY(-100%);
+  }
+
+  50% {
+    transform: translateY(0);
+  }
+
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+.animate-scroll-indicator {
+  animation: scroll-indicator 2s cubic-bezier(0.645, 0.045, 0.355, 1) infinite;
+}
